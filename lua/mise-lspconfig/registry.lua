@@ -275,7 +275,7 @@ return {
 	["rnix"] = { tool = "cargo:rnix-lsp", bin = { "rnix-lsp" } },
 	["robotcode"] = { tool = "pipx:robotcode", bin = { "robotcode" } },
 	["robotframework_ls"] = { tool = "pipx:robotframework-lsp", bin = { "robotframework_ls" } },
-	["roc_ls"] = { tool = "ubi:roc-lang/roc", bin = { "roc_language_server" } },
+	["roc_ls"] = { tool = "roc", bin = { "roc_language_server" } },
 	["roslyn_ls"] = { bin = { "roslyn-language-server" } },
 	["rpmspec"] = { tool = "pipx:rpm-spec-language-server", bin = { "rpm_lsp_server" } },
 	["rubocop"] = { tool = "gem:rubocop", bin = { "rubocop" } },
